@@ -10,7 +10,7 @@ const script: Firebot.CustomScript<Params> = {
 			name: 'MattachineGG\'s Faker',
 			description: 'A custom script for generating fake data.',
 			author: 'MattachineGG',
-			version: '1.0.0',
+			version: '1.0.1',
 			firebotVersion: '5'
 		};
 	},
